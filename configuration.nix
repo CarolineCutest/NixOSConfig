@@ -8,7 +8,7 @@
   imports =
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
-      #./virtualbox-fix.nix
+      ./virtualbox-fix.nix
     ];
 
 
@@ -228,7 +228,6 @@
      android-tools
      testdisk
      tlp
-     prismlauncher
      (prismlauncher.override {
         additionalLibs = [ openxr-loader ];
       })
